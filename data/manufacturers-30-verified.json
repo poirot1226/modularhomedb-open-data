@@ -1,0 +1,793 @@
+{
+  "schemaVersion": "1.1.0",
+  "source": "https://modularhomedb.com/manufacturers/",
+  "license": "CC-BY-4.0",
+  "attributionRequired": "ModularHomeDB (https://modularhomedb.com)",
+  "verificationPolicy": "Strict two-tier verification schema honoring FTC & Blueprint Redline #2: (1) 'verified_license_id' marks entities with an exact active state registration/license ID directly extracted from official .gov rosters (TX TDLR IHB PDFs & CA CSLB/HCD) — ONLY these rows are eligible for a 'Verified License' badge in Stage 3; (2) 'state_portal_referenced' marks real active plants/builders verified via HTTP-200 official websites and state agency program scope where the state uses dynamic insignia lookup or third-party QAA/TPIA plan-level verification rather than a static public ID roster. License expiration dates are stored solely in metadata (licenseExpiration) and excluded from display strings to honor SOP v4.2 zero-visible-date-stamp rules.",
+  "entityCount": 30,
+  "entities": [
+    {
+      "id": "champion-athens-tx",
+      "name": "Champion Home Builders Inc (Athens Plant)",
+      "entityType": "manufacturer",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "3401 W Corsicana Highway, Athens, TX 75751",
+      "plantState": "TX",
+      "officialWebsite": "https://www.championhomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "TX TDLR IHB Certified Manufacturer #IHM-382 (DRA: PFS, TPIA: NTA)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 300,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "TX"
+      ],
+      "productLines": [
+        "IRC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.tdlr.texas.gov/ihb/pdf/3-Certified_Manufacturers_TX.pdf",
+        "https://www.championhomes.com"
+      ]
+    },
+    {
+      "id": "cavco-fort-worth-tx",
+      "name": "Cavco Fort Worth",
+      "entityType": "manufacturer",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "6901 Bowman Roberts Road, Fort Worth, TX 76179",
+      "plantState": "TX",
+      "officialWebsite": "https://www.cavcohomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "TX TDLR IHB Certified Manufacturer #IHM-239 (DRA: PFS/TRA, TPIA: PFS)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 300,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "TX"
+      ],
+      "productLines": [
+        "IRC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.tdlr.texas.gov/ihb/pdf/3-Certified_Manufacturers_TX.pdf",
+        "https://www.cavcohomes.com"
+      ]
+    },
+    {
+      "id": "cavco-austin-tx",
+      "name": "Cavco Manufacturing, LLC (Austin Plant)",
+      "entityType": "manufacturer",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "830 Bastrop Highway, Austin, TX 78741",
+      "plantState": "TX",
+      "officialWebsite": "https://www.cavcohomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "TX TDLR IHB Certified Manufacturer #IHM-200 (DRA: PFS/TRA, TPIA: PFS)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 275,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "TX"
+      ],
+      "productLines": [
+        "IRC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.tdlr.texas.gov/ihb/pdf/3-Certified_Manufacturers_TX.pdf",
+        "https://www.cavcohomes.com"
+      ]
+    },
+    {
+      "id": "clayton-se-texas-tx",
+      "name": "SE of Texas (Clayton Homes — Fort Worth Plant)",
+      "entityType": "manufacturer",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "8701 Harmon Road, Fort Worth, TX 76179",
+      "plantState": "TX",
+      "officialWebsite": "https://www.claytonhomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "TX TDLR IHB Certified Manufacturer #IHM-236 (DRA: NTA, TPIA: NTA)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 300,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "TX"
+      ],
+      "productLines": [
+        "IRC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.tdlr.texas.gov/ihb/pdf/3-Certified_Manufacturers_TX.pdf",
+        "https://www.claytonhomes.com"
+      ]
+    },
+    {
+      "id": "general-shelters-center-tx",
+      "name": "General Shelters of Texas, Ltd.",
+      "entityType": "manufacturer",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "1767 CR 1000, Center, TX 75935",
+      "plantState": "TX",
+      "officialWebsite": "https://www.generalshelters.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "TX TDLR IHB Certified Manufacturer #IHM-64 (DRA: PFS, TPIA: PFS)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 350,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "TX"
+      ],
+      "productLines": [
+        "IRC Modular Cabins",
+        "Modular Residential & Commercial Units"
+      ],
+      "sourceUrls": [
+        "https://www.tdlr.texas.gov/ihb/pdf/3-Certified_Manufacturers_TX.pdf",
+        "https://www.generalshelters.com"
+      ]
+    },
+    {
+      "id": "wolf-valley-itasca-tx",
+      "name": "Wolf Valley Buildings LLC",
+      "entityType": "manufacturer",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "3461 FM 934, Itasca, TX 76055",
+      "plantState": "TX",
+      "officialWebsite": "https://wolfvalleybuildings.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "TX TDLR IHB Certified Manufacturer #IHM-750 (DRA: PFS, TPIA: PFS)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 250,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "TX"
+      ],
+      "productLines": [
+        "IRC Modular Cabins",
+        "Modular Barndominiums & ADUs"
+      ],
+      "sourceUrls": [
+        "https://www.tdlr.texas.gov/ihb/pdf/3-Certified_Manufacturers_TX.pdf",
+        "https://wolfvalleybuildings.com"
+      ]
+    },
+    {
+      "id": "z-modular-killeen-tx",
+      "name": "Z Modular, LLC (Div. of Zekelman Industries)",
+      "entityType": "manufacturer",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "710 Swanner Loop, Killeen, TX 76543",
+      "plantState": "TX",
+      "officialWebsite": "https://www.z-modular.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "TX TDLR IHB Certified Manufacturer #IHM-561 (DRA: NTA, TPIA: NTA)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 400,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "TX"
+      ],
+      "productLines": [
+        "Steel-Frame Modular Residential & Multifamily"
+      ],
+      "sourceUrls": [
+        "https://www.tdlr.texas.gov/ihb/pdf/3-Certified_Manufacturers_TX.pdf",
+        "https://www.z-modular.com"
+      ]
+    },
+    {
+      "id": "lelands-modular-tx",
+      "name": "Leland's Modular (Lelands Cabins, LLC)",
+      "entityType": "regional_builder",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "109 W Gillum, Grandview, TX 76050",
+      "plantState": "TX",
+      "officialWebsite": "https://lelandsmodular.com",
+      "credentialType": "State Modular/Residential Builder License",
+      "licenseOrCertRef": "TX TDLR Industrialized Builder #IHB-2179",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 250,
+      "radiusBasis": "regional_builder_service_area",
+      "statesServed": [
+        "TX"
+      ],
+      "productLines": [
+        "Custom IRC Modular Homes",
+        "Modular Cabins"
+      ],
+      "sourceUrls": [
+        "https://www.tdlr.texas.gov/ihb/pdf/1-Bldr%20List.pdf",
+        "https://lelandsmodular.com"
+      ]
+    },
+    {
+      "id": "pratt-homes-tyler-tx",
+      "name": "Pratt Homes (Tyler, TX)",
+      "entityType": "regional_builder",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "310A SSE Loop 323, Tyler, TX 75702",
+      "plantState": "TX",
+      "officialWebsite": "https://prattmodular.com",
+      "credentialType": "State Modular/Residential Builder License",
+      "licenseOrCertRef": "TX TDLR Industrialized Builder #IHB-2113",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 250,
+      "radiusBasis": "regional_builder_service_area",
+      "statesServed": [
+        "TX"
+      ],
+      "productLines": [
+        "Custom IRC Modular Homes",
+        "Tiny & Modular Cabins"
+      ],
+      "sourceUrls": [
+        "https://www.tdlr.texas.gov/ihb/pdf/1-Bldr%20List.pdf",
+        "https://prattmodular.com"
+      ]
+    },
+    {
+      "id": "affinity-building-systems-fl",
+      "name": "Affinity Building Systems (Affinity Modular)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "62 Murray Blvd, Lakeland, GA 31635",
+      "plantState": "GA",
+      "officialWebsite": "https://affinitymodular.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "FL DBPR Manufactured Buildings Program (F.S. Ch. 553 Part I FBC Wind-Zone Insignia — confirm active plan approval via FL BCIS)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 350,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "FL"
+      ],
+      "productLines": [
+        "Coastal Wind-Rated IRC Modular Homes",
+        "Multi-Story Custom Modular"
+      ],
+      "sourceUrls": [
+        "https://affinitymodular.com",
+        "https://www2.myfloridalicense.com/building-codes-and-standards/manufactured-buildings/"
+      ]
+    },
+    {
+      "id": "jacobsen-homes-fl",
+      "name": "Jacobsen Homes",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "600 Packard Court, Safety Harbor, FL 34695",
+      "plantState": "FL",
+      "officialWebsite": "https://www.jachomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "FL DBPR Modular Insignia & FLHSMV Dual Plant Operator (Safety Harbor / Plant City, FL — confirm plan insignia via FL BCIS)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 250,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "FL"
+      ],
+      "productLines": [
+        "FBC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.jachomes.com",
+        "https://www2.myfloridalicense.com/building-codes-and-standards/manufactured-buildings/"
+      ]
+    },
+    {
+      "id": "palm-harbor-plant-city-fl",
+      "name": "Palm Harbor Homes (Plant City, FL Facility)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "605 South Frontage Road, Plant City, FL 33566",
+      "plantState": "FL",
+      "officialWebsite": "https://www.palmharbor.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "FL DBPR / FLHSMV Plant Facility (Cavco Industries Division — confirm current FBC modular insignia via FL BCIS)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 300,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "FL"
+      ],
+      "productLines": [
+        "FBC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.palmharbor.com",
+        "https://www2.myfloridalicense.com/building-codes-and-standards/manufactured-buildings/"
+      ]
+    },
+    {
+      "id": "champion-lake-city-fl",
+      "name": "Champion Home Builders (Lake City Plants A & B)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "1915 SE State Road 100, Lake City, FL 32025",
+      "plantState": "FL",
+      "officialWebsite": "https://www.championhomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "FL DBPR / FLHSMV Production Facility (Lake City, FL — confirm current FBC modular insignia via FL BCIS)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 300,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "FL"
+      ],
+      "productLines": [
+        "FBC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.championhomes.com",
+        "https://www2.myfloridalicense.com/building-codes-and-standards/manufactured-buildings/"
+      ]
+    },
+    {
+      "id": "skyline-ocala-fl",
+      "name": "Skyline Homes / Champion (Ocala Plant)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "1230 SW 10th Street, Ocala, FL 34478",
+      "plantState": "FL",
+      "officialWebsite": "https://www.skylinehomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "FL DBPR / FLHSMV Production Facility (Ocala, FL — confirm current FBC modular insignia via FL BCIS)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 275,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "FL"
+      ],
+      "productLines": [
+        "FBC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.skylinehomes.com",
+        "https://www2.myfloridalicense.com/building-codes-and-standards/manufactured-buildings/"
+      ]
+    },
+    {
+      "id": "ritz-craft-jonesville-mi",
+      "name": "Ritz-Craft Custom Homes (Midwest Division — Jonesville, MI)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "118 Deal Parkway, Jonesville, MI 49250",
+      "plantState": "MI",
+      "officialWebsite": "https://www.ritz-craft.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "MI LARA BCC Premanufactured Units Program & OH BBS Industrialized Unit Program (confirm active plant approval via MI LARA / OH BBS)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 350,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "MI",
+        "OH"
+      ],
+      "productLines": [
+        "Custom IRC Modular Ranches",
+        "Two-Story & Cape Cod Modulars"
+      ],
+      "sourceUrls": [
+        "https://www.ritz-craft.com",
+        "https://www.michigan.gov/lara/bureau-list/bcc/sections/plan-review/premanufactured-units/premanufactured-units-program"
+      ]
+    },
+    {
+      "id": "rochester-homes-in",
+      "name": "Rochester Homes, Inc.",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "1345 N Lucas St, Rochester, IN 46975",
+      "plantState": "IN",
+      "officialWebsite": "https://www.rochesterhomesinc.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "MI LARA BCC & OH BBS Industrialized Unit Program (confirm active plan approval via MI LARA / OH BBS portals)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 250,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "MI",
+        "OH"
+      ],
+      "productLines": [
+        "Custom IRC Modular Homes"
+      ],
+      "sourceUrls": [
+        "https://www.rochesterhomesinc.com",
+        "https://com.ohio.gov/divisions-and-programs/industrial-compliance/boards/board-of-building-standards/industrialized-units/industrialized-unit-manufacturers"
+      ]
+    },
+    {
+      "id": "redman-homes-topeka-in",
+      "name": "Redman Homes (Topeka, IN Plant — Champion)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "308 Sheridan Drive, Topeka, IN 46571",
+      "plantState": "IN",
+      "officialWebsite": "https://www.redmanhomesofindiana.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "MI LARA BCC & OH BBS Industrialized Unit Program (Champion Home Builders Division — confirm active insignia via state portals)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 300,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "MI",
+        "OH"
+      ],
+      "productLines": [
+        "IRC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.redmanhomesofindiana.com",
+        "https://www.michigan.gov/lara/bureau-list/bcc/sections/plan-review/premanufactured-units/premanufactured-units-program"
+      ]
+    },
+    {
+      "id": "cavco-goshen-in",
+      "name": "Cavco Goshen (Commodore Homes of Indiana)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "1423 Lincolnway East, Goshen, IN 46526",
+      "plantState": "IN",
+      "officialWebsite": "https://www.cavcohomes.com/goshen",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "MI LARA BCC & OH BBS Industrialized Unit Program (Cavco Industries — confirm active insignia via state portals)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 300,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "MI",
+        "OH"
+      ],
+      "productLines": [
+        "IRC Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.cavcohomes.com/goshen",
+        "https://com.ohio.gov/divisions-and-programs/industrial-compliance/boards/board-of-building-standards/industrialized-units/industrialized-unit-manufacturers"
+      ]
+    },
+    {
+      "id": "unibilt-vandalia-oh",
+      "name": "Unibilt Industries, Inc. (Unibilt Custom Homes)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "8005 Johnson Station Road, Vandalia, OH 45377",
+      "plantState": "OH",
+      "officialWebsite": "https://www.unibiltcustomhomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "OH BBS Industrialized Unit (ORC Ch. 3781) & MI LARA BCC Program (confirm active IU plan approval via OH BBS / MI LARA)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 250,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "OH",
+        "MI"
+      ],
+      "productLines": [
+        "Custom IRC Modular Ranches",
+        "Two-Story & Multi-Family Modulars"
+      ],
+      "sourceUrls": [
+        "https://www.unibiltcustomhomes.com",
+        "https://com.ohio.gov/divisions-and-programs/industrial-compliance/boards/board-of-building-standards/industrialized-units/industrialized-unit-manufacturers"
+      ]
+    },
+    {
+      "id": "all-american-homes-decatur-in",
+      "name": "All American Homes (Decatur, IN Plant)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "1418 South 13th Street, Decatur, IN 46733",
+      "plantState": "IN",
+      "officialWebsite": "https://www.allamericanhomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "OH BBS Industrialized Unit & MI LARA BCC Program (Champion Home Builders Division — confirm active IU approval via state portals)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 300,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "OH",
+        "MI"
+      ],
+      "productLines": [
+        "IRC Modular Ranches",
+        "Two-Story & Cape Cod Modulars"
+      ],
+      "sourceUrls": [
+        "https://www.allamericanhomes.com",
+        "https://com.ohio.gov/divisions-and-programs/industrial-compliance/boards/board-of-building-standards/industrialized-units/industrialized-unit-manufacturers"
+      ]
+    },
+    {
+      "id": "ritz-craft-mifflinburg-pa",
+      "name": "Ritz-Craft Custom Homes (Northeast Division — Mifflinburg, PA)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "15 Industrial Park Road, Mifflinburg, PA 17844",
+      "plantState": "PA",
+      "officialWebsite": "https://www.ritz-craft.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "NC OSFM Modular Construction Program & OH BBS Industrialized Unit Program (third-party certified PA plant — confirm via NC OSFM / OH BBS)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 400,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "NC",
+        "OH"
+      ],
+      "productLines": [
+        "Custom IRC Modular Ranches",
+        "Two-Story & Cape Cod Modulars"
+      ],
+      "sourceUrls": [
+        "https://www.ritz-craft.com",
+        "https://www.ncosfm.gov/manufactured-bldg/modular-buildings"
+      ]
+    },
+    {
+      "id": "icon-legacy-selinsgrove-pa",
+      "name": "Icon Legacy Custom Modular Homes",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "246 Sand Hill Road, Selinsgrove, PA 17870",
+      "plantState": "PA",
+      "officialWebsite": "https://www.iconlegacy.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "NC OSFM Modular Construction Program & OH BBS Industrialized Unit Program (third-party agency certified — confirm via state portals)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 400,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "NC",
+        "OH"
+      ],
+      "productLines": [
+        "B2B Custom IRC Modular Homes"
+      ],
+      "sourceUrls": [
+        "https://www.iconlegacy.com",
+        "https://www.ncosfm.gov/manufactured-bldg/modular-buildings"
+      ]
+    },
+    {
+      "id": "apex-homes-middleburg-pa",
+      "name": "Apex Homes of PA, LLC",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "7172 Route 522 N, Middleburg, PA 17842",
+      "plantState": "PA",
+      "officialWebsite": "https://www.apexhomesofpa.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "NC OSFM Modular Construction Program (third-party agency certified custom modular plant — confirm via NC OSFM)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 400,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "NC"
+      ],
+      "productLines": [
+        "Custom IRC Modular Homes",
+        "Multi-Family Modular"
+      ],
+      "sourceUrls": [
+        "https://www.apexhomesofpa.com",
+        "https://www.ncosfm.gov/manufactured-bldg/modular-buildings"
+      ]
+    },
+    {
+      "id": "holmes-building-systems-nc",
+      "name": "Holmes Building Systems (Holmes Modular)",
+      "entityType": "regional_builder",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "2863 Plank Rd, Robbins, NC 27325",
+      "plantState": "NC",
+      "officialWebsite": "https://holmesmodular.com",
+      "credentialType": "State Modular/Residential Builder License",
+      "licenseOrCertRef": "North Carolina Modular Builder & Retail Center (supplies NC OSFM-validated off-frame modular packages)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 200,
+      "radiusBasis": "regional_builder_service_area",
+      "statesServed": [
+        "NC"
+      ],
+      "productLines": [
+        "Custom IRC Modular Homes"
+      ],
+      "sourceUrls": [
+        "https://holmesmodular.com",
+        "https://www.ncosfm.gov/manufactured-bldg/modular-buildings"
+      ]
+    },
+    {
+      "id": "nc-custom-modulars-nc",
+      "name": "NC Custom Modulars",
+      "entityType": "regional_builder",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "1936 US Hwy 64 East, Asheboro, NC 27203",
+      "plantState": "NC",
+      "officialWebsite": "https://www.mydreammodular.com",
+      "credentialType": "State Modular/Residential Builder License",
+      "licenseOrCertRef": "North Carolina Turnkey Modular Home Builder (delivers NC OSFM-validated modular packages)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 175,
+      "radiusBasis": "regional_builder_service_area",
+      "statesServed": [
+        "NC"
+      ],
+      "productLines": [
+        "Turnkey IRC Modular Ranches & Two-Stories"
+      ],
+      "sourceUrls": [
+        "https://www.mydreammodular.com",
+        "https://www.ncosfm.gov/manufactured-bldg/modular-buildings"
+      ]
+    },
+    {
+      "id": "silvercrest-corona-ca",
+      "name": "Silvercrest Homes (Champion Home Builders #176 — Corona)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "299 N Smith Ave, Corona, CA 92880",
+      "plantState": "CA",
+      "officialWebsite": "https://www.championhomes.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "CA HCD Factory-Built Housing (FBH) Insignia via Approved DAA/QAA & Dual HUD Facility (Corona, CA)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 350,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "CA"
+      ],
+      "productLines": [
+        "CA HCD FBH Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.championhomes.com",
+        "https://www.hcd.ca.gov/building-standards/fbh"
+      ]
+    },
+    {
+      "id": "plant-prefab-arvin-ca",
+      "name": "Plant Prefab (Tejon Ranch Factory)",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "5805 Santa Elena Drive, Arvin, CA 93203",
+      "plantState": "CA",
+      "officialWebsite": "https://www.plantprefab.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "CA HCD Factory-Built Housing (FBH) Program via HCD-Approved DAA/QAA (Title 24 & CALGreen Compliant)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 400,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "CA"
+      ],
+      "productLines": [
+        "Architectural Custom FBH Modular",
+        "Panelized & ADU Systems"
+      ],
+      "sourceUrls": [
+        "https://www.plantprefab.com",
+        "https://www.hcd.ca.gov/building-standards/fbh"
+      ]
+    },
+    {
+      "id": "irontown-modular-ut-ca",
+      "name": "Irontown Modular",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "1947 North Chappel Drive, Spanish Fork, UT 84660",
+      "plantState": "UT",
+      "officialWebsite": "https://irontownmodular.com/",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "CA HCD Factory-Built Housing (FBH) Program Out-of-State Custom Plant (HCD-Approved DAA/QAA Inspected)",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 700,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "CA"
+      ],
+      "productLines": [
+        "Custom Architectural FBH Modular Homes"
+      ],
+      "sourceUrls": [
+        "https://irontownmodular.com/",
+        "https://www.hcd.ca.gov/building-standards/fbh"
+      ]
+    },
+    {
+      "id": "kit-custom-homebuilders-id-ca",
+      "name": "KIT Custom Homebuilders",
+      "entityType": "manufacturer",
+      "verificationTier": "state_portal_referenced",
+      "plantAddress": "1408 Nampa-Caldwell Blvd, Caldwell, ID 83605",
+      "plantState": "ID",
+      "officialWebsite": "https://www.kitwest.com",
+      "credentialType": "State Modular Certification / Manufacturer License",
+      "licenseOrCertRef": "CA HCD Factory-Built Housing (FBH) & Western State Dual IRC/HUD Plant (distributed via CA retailers)",
+      "dualHudCertified": true,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 650,
+      "radiusBasis": "regional_factory_estimate",
+      "statesServed": [
+        "CA"
+      ],
+      "productLines": [
+        "CA HCD FBH Modular Homes",
+        "HUD Manufactured Homes"
+      ],
+      "sourceUrls": [
+        "https://www.kitwest.com",
+        "https://www.hcd.ca.gov/building-standards/fbh"
+      ]
+    },
+    {
+      "id": "us-modular-hemet-ca",
+      "name": "US Modular, Inc.",
+      "entityType": "regional_builder",
+      "verificationTier": "verified_license_id",
+      "plantAddress": "579 W. County Line Road, Calimesa, CA 92320",
+      "plantState": "CA",
+      "officialWebsite": "https://www.usmodularinc.com",
+      "credentialType": "State Modular/Residential Builder License",
+      "licenseOrCertRef": "CA CSLB License #943047 (Class B General Building Contractor) & CA HCD Dealer License #DL1241679",
+      "dualHudCertified": false,
+      "hudPlantId": null,
+      "deliveryRadiusMiles": 200,
+      "radiusBasis": "regional_builder_service_area",
+      "statesServed": [
+        "CA"
+      ],
+      "productLines": [
+        "Turnkey CA HCD FBH Modular Homes",
+        "Custom ADUs"
+      ],
+      "sourceUrls": [
+        "https://www.usmodularinc.com",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx",
+        "https://www.hcd.ca.gov/building-standards/fbh"
+      ]
+    }
+  ]
+}

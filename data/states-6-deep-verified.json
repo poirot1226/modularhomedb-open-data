@@ -1,0 +1,705 @@
+{
+  "schemaVersion": "1.1.0",
+  "metadataOnlyDateModified": "2026-12-30",
+  "priorityOrderBasis": "Cafe GeFei KD & Google Ads US/EN volume execution order (TX -> FL -> MI -> OH -> NC -> CA)",
+  "pricingDisclaimer": "All dollar figures represent estimated market ranges derived from US residential modular construction benchmarks (60/40 factory-to-site-work split) and state code/regional cost differentials; site-specific soils, utility distance, and local AHJ fees vary materially.",
+  "states": [
+    {
+      "code": "TX",
+      "name": "Texas",
+      "wave1PriorityRank": 1,
+      "searchVolumeMonthly": 4400,
+      "gefeiKd": 14.4,
+      "regulatoryAgency": {
+        "name": "Texas Department of Licensing and Regulation (TDLR) — Industrialized Housing and Buildings (IHB) Program",
+        "shortName": "TX TDLR IHB",
+        "statuteRef": "Texas Occupations Code Chapter 1202; 16 TAC Chapter 70",
+        "adoptedResidentialCode": "International Residential Code (IRC) as adopted by the Texas Industrialized Building Code Council",
+        "labelMechanism": "TDLR IHB Certification Decal (off-site modules inspected by approved DRA/TPIA; local AHJ permits site/foundation)",
+        "officialProgramUrl": "https://www.tdlr.texas.gov/ihb/",
+        "officialRegistryUrl": "https://www.tdlr.texas.gov/ihb/ihblists.htm",
+        "officialCodesUrl": "https://www.tdlr.texas.gov/ihb/codes.htm"
+      },
+      "climateAndHazardProfile": {
+        "primaryHazardKey": "high_wind",
+        "primaryHazardLabel": "Texas Gulf Coast Windstorm (TDI) & Expansive Clay Soil",
+        "frostDepthInches": 6,
+        "recommendedFoundations": [
+          "slab",
+          "crawlspace"
+        ],
+        "discouragedFoundations": [
+          "basement"
+        ],
+        "foundationNote": "Post-tensioned or engineered reinforced concrete slabs dominate due to expansive clay soils; basements are uncommon and expensive outside select Hill Country rock lots."
+      },
+      "costBenchmarks": {
+        "factoryBoxPerSqFt": {
+          "low": 78,
+          "mid": 102,
+          "high": 142
+        },
+        "foundationPerFootprintSqFt": {
+          "slab": {
+            "low": 8.5,
+            "mid": 12,
+            "high": 17.5
+          },
+          "crawlspace": {
+            "low": 11,
+            "mid": 15.5,
+            "high": 22
+          },
+          "basement": {
+            "low": 34,
+            "mid": 46,
+            "high": 64
+          }
+        },
+        "craneAndSetBase": {
+          "low": 4200,
+          "mid": 6500,
+          "high": 10500
+        },
+        "cranePerAdditionalModule": {
+          "low": 950,
+          "mid": 1400,
+          "high": 2100
+        },
+        "sitePrepAndPermits": {
+          "low": 6500,
+          "mid": 11500,
+          "high": 19500
+        },
+        "utilitiesMunicipal": {
+          "low": 5000,
+          "mid": 8500,
+          "high": 14000
+        },
+        "utilitiesRuralWellSeptic": {
+          "low": 14500,
+          "mid": 23500,
+          "high": 36000
+        },
+        "hazardUpgradePerSqFt": {
+          "standard": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_wind": {
+            "low": 8,
+            "mid": 13,
+            "high": 20
+          },
+          "high_snow": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_seismic_wui": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          }
+        }
+      },
+      "loanEligibility": {
+        "ircModularEligible": true,
+        "eligibleLoanTypes": [
+          "Conventional 30-Year Construction-to-Permanent",
+          "FHA One-Time Close",
+          "VA Construction Loan",
+          "USDA Single-Close (eligible rural zones)"
+        ],
+        "contrastWithHud": "Off-frame TDLR IHB modular homes placed on permanent foundations are titled as real property and are generally eligible for standard site-built mortgages—subject to lender underwriting, builder approval, permanent foundation engineering certification, and local comparable-sale appraisals."
+      }
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "wave1PriorityRank": 2,
+      "searchVolumeMonthly": 6600,
+      "gefeiKd": 27.8,
+      "regulatoryAgency": {
+        "name": "Florida Department of Business and Professional Regulation (DBPR) — Manufactured (Modular) Buildings Program",
+        "shortName": "FL DBPR BCIS",
+        "statuteRef": "Florida Statutes Chapter 553, Part I (F.S. 553.35–553.42); Rule 61-41, F.A.C.",
+        "adoptedResidentialCode": "Florida Building Code (FBC) — Residential (with Wind-Borne Debris & High-Velocity Hurricane Zone provisions)",
+        "labelMechanism": "DBPR State Modular Insignia (state preempts local re-review of closed factory modules; local AHJ permits foundation, elevation, & utilities)",
+        "officialProgramUrl": "https://www2.myfloridalicense.com/building-codes-and-standards/manufactured-buildings/",
+        "officialRegistryUrl": "https://www2.myfloridalicense.com/building-codes-and-standards/manufactured-buildings/",
+        "officialCodesUrl": "https://www2.myfloridalicense.com/building-codes-and-standards/"
+      },
+      "climateAndHazardProfile": {
+        "primaryHazardKey": "high_wind",
+        "primaryHazardLabel": "Florida Wind-Borne Debris Region / High-Velocity Hurricane Zone (HVHZ)",
+        "frostDepthInches": 0,
+        "recommendedFoundations": [
+          "slab",
+          "crawlspace"
+        ],
+        "discouragedFoundations": [
+          "basement"
+        ],
+        "foundationNote": "High water tables, sandy/limestone soils, and coastal FEMA flood-zone elevation rules make full basements practically unviable across almost all of Florida; reinforced stem-wall slabs or elevated pier/pilings are standard."
+      },
+      "costBenchmarks": {
+        "factoryBoxPerSqFt": {
+          "low": 88,
+          "mid": 116,
+          "high": 162
+        },
+        "foundationPerFootprintSqFt": {
+          "slab": {
+            "low": 9.5,
+            "mid": 13.5,
+            "high": 19.5
+          },
+          "crawlspace": {
+            "low": 13,
+            "mid": 18.5,
+            "high": 27
+          },
+          "basement": {
+            "low": 44,
+            "mid": 60,
+            "high": 85
+          }
+        },
+        "craneAndSetBase": {
+          "low": 4800,
+          "mid": 7500,
+          "high": 12000
+        },
+        "cranePerAdditionalModule": {
+          "low": 1100,
+          "mid": 1600,
+          "high": 2400
+        },
+        "sitePrepAndPermits": {
+          "low": 8500,
+          "mid": 15000,
+          "high": 26000
+        },
+        "utilitiesMunicipal": {
+          "low": 5500,
+          "mid": 9500,
+          "high": 16000
+        },
+        "utilitiesRuralWellSeptic": {
+          "low": 13500,
+          "mid": 22000,
+          "high": 34000
+        },
+        "hazardUpgradePerSqFt": {
+          "standard": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_wind": {
+            "low": 14,
+            "mid": 22,
+            "high": 34
+          },
+          "high_snow": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_seismic_wui": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          }
+        }
+      },
+      "loanEligibility": {
+        "ircModularEligible": true,
+        "eligibleLoanTypes": [
+          "Conventional 30-Year Construction-to-Permanent",
+          "FHA One-Time Close",
+          "VA Construction Loan",
+          "USDA Single-Close (eligible rural zones)"
+        ],
+        "contrastWithHud": "Off-frame F.S. Ch. 553 Part I modular homes carrying a DBPR insignia are built to the Florida Building Code (not DHSMV/HUD Ch. 320) and are generally eligible for conventional real-estate mortgages—subject to lender underwriting, flood/windstorm insurance eligibility, permanent foundation certification, and local comps."
+      }
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "wave1PriorityRank": 3,
+      "searchVolumeMonthly": 6600,
+      "gefeiKd": null,
+      "regulatoryAgency": {
+        "name": "Michigan Department of Licensing and Regulatory Affairs (LARA) — Bureau of Construction Codes (BCC) Premanufactured Units Program",
+        "shortName": "MI LARA BCC",
+        "statuteRef": "Stille-DeRossett-Hale Single State Construction Code Act, 1972 PA 230, Section 19 (MCL 125.1519)",
+        "adoptedResidentialCode": "Michigan Residential Code (MRC, IRC-based with northern snow-load & energy provisions)",
+        "labelMechanism": "LARA Certificate of Acceptability & State Premanufactured Unit Certification Label",
+        "officialProgramUrl": "https://www.michigan.gov/lara/bureau-list/bcc/sections/plan-review/premanufactured-units/premanufactured-units-program",
+        "officialRegistryUrl": "https://aca-prod.accela.com/lara/",
+        "officialCodesUrl": "https://www.michigan.gov/lara/bureau-list/bcc/rules-acts"
+      },
+      "climateAndHazardProfile": {
+        "primaryHazardKey": "high_snow",
+        "primaryHazardLabel": "Northern Lake-Effect Snow Load (40–70+ psf) & 42–60 in. Frost Line",
+        "frostDepthInches": 42,
+        "recommendedFoundations": [
+          "basement",
+          "crawlspace"
+        ],
+        "discouragedFoundations": [],
+        "foundationNote": "Because footings must already extend 42–60 inches below grade for frost protection, full poured concrete basements are widely preferred in Michigan and offer strong resale value."
+      },
+      "costBenchmarks": {
+        "factoryBoxPerSqFt": {
+          "low": 82,
+          "mid": 108,
+          "high": 148
+        },
+        "foundationPerFootprintSqFt": {
+          "slab": {
+            "low": 10.5,
+            "mid": 14.5,
+            "high": 20
+          },
+          "crawlspace": {
+            "low": 13,
+            "mid": 17.5,
+            "high": 24
+          },
+          "basement": {
+            "low": 24,
+            "mid": 33,
+            "high": 46
+          }
+        },
+        "craneAndSetBase": {
+          "low": 4500,
+          "mid": 6800,
+          "high": 11000
+        },
+        "cranePerAdditionalModule": {
+          "low": 1000,
+          "mid": 1450,
+          "high": 2200
+        },
+        "sitePrepAndPermits": {
+          "low": 6500,
+          "mid": 11000,
+          "high": 18500
+        },
+        "utilitiesMunicipal": {
+          "low": 5500,
+          "mid": 9000,
+          "high": 14500
+        },
+        "utilitiesRuralWellSeptic": {
+          "low": 15000,
+          "mid": 24000,
+          "high": 37000
+        },
+        "hazardUpgradePerSqFt": {
+          "standard": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_wind": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_snow": {
+            "low": 7,
+            "mid": 12,
+            "high": 18
+          },
+          "high_seismic_wui": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          }
+        }
+      },
+      "loanEligibility": {
+        "ircModularEligible": true,
+        "eligibleLoanTypes": [
+          "Conventional 30-Year Construction-to-Permanent",
+          "FHA One-Time Close",
+          "VA Construction Loan",
+          "USDA Single-Close (eligible rural zones)"
+        ],
+        "contrastWithHud": "Michigan LARA-certified off-frame premanufactured units built to the Michigan Residential Code on permanent foundations are generally eligible for conventional real-estate financing and site-built appraisal comps—subject to lender underwriting, builder approval, and local comparable sales."
+      }
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "wave1PriorityRank": 4,
+      "searchVolumeMonthly": 5400,
+      "gefeiKd": null,
+      "regulatoryAgency": {
+        "name": "Ohio Department of Commerce — Board of Building Standards (BBS) Industrialized Unit (IU) Program",
+        "shortName": "OH BBS IU",
+        "statuteRef": "Ohio Revised Code (ORC) Chapter 3781 (ORC 3781.10); OAC Chapter 4101:10 (Ohio Industrialized Unit Rules) & OAC 4101:8 (RCO)",
+        "adoptedResidentialCode": "Residential Code of Ohio (RCO, IRC-based)",
+        "labelMechanism": "Ohio BBS Industrialized Unit (IU) Insignia affixed in-plant (explicitly excludes federal HUD manufactured homes)",
+        "officialProgramUrl": "https://com.ohio.gov/divisions-and-programs/industrial-compliance/boards/board-of-building-standards/industrialized-units/industrialized-unit-manufacturers",
+        "officialRegistryUrl": "https://com.ohio.gov/divisions-and-programs/industrial-compliance/boards/board-of-building-standards/industrialized-units/industrialized-unit-manufacturers",
+        "officialCodesUrl": "https://com.ohio.gov/divisions-and-programs/industrial-compliance/boards/board-of-building-standards/building-codes-and-interpretations"
+      },
+      "climateAndHazardProfile": {
+        "primaryHazardKey": "high_snow",
+        "primaryHazardLabel": "Midwest Frost Line (32–36 in.) & Northeast Ohio Snow Belt",
+        "frostDepthInches": 32,
+        "recommendedFoundations": [
+          "basement",
+          "crawlspace"
+        ],
+        "discouragedFoundations": [],
+        "foundationNote": "Dense Ohio/Indiana factory cluster keeps transport distances short (often under 150 miles); full basements and block crawlspaces are standard across most counties."
+      },
+      "costBenchmarks": {
+        "factoryBoxPerSqFt": {
+          "low": 78,
+          "mid": 103,
+          "high": 140
+        },
+        "foundationPerFootprintSqFt": {
+          "slab": {
+            "low": 9.5,
+            "mid": 13,
+            "high": 18
+          },
+          "crawlspace": {
+            "low": 12,
+            "mid": 16.5,
+            "high": 22.5
+          },
+          "basement": {
+            "low": 22.5,
+            "mid": 31,
+            "high": 43
+          }
+        },
+        "craneAndSetBase": {
+          "low": 4000,
+          "mid": 6200,
+          "high": 9800
+        },
+        "cranePerAdditionalModule": {
+          "low": 900,
+          "mid": 1350,
+          "high": 2000
+        },
+        "sitePrepAndPermits": {
+          "low": 6000,
+          "mid": 10200,
+          "high": 17000
+        },
+        "utilitiesMunicipal": {
+          "low": 5000,
+          "mid": 8200,
+          "high": 13500
+        },
+        "utilitiesRuralWellSeptic": {
+          "low": 14000,
+          "mid": 22500,
+          "high": 35000
+        },
+        "hazardUpgradePerSqFt": {
+          "standard": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_wind": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_snow": {
+            "low": 5,
+            "mid": 9,
+            "high": 14
+          },
+          "high_seismic_wui": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          }
+        }
+      },
+      "loanEligibility": {
+        "ircModularEligible": true,
+        "eligibleLoanTypes": [
+          "Conventional 30-Year Construction-to-Permanent",
+          "FHA One-Time Close",
+          "VA Construction Loan",
+          "USDA Single-Close (eligible rural zones)"
+        ],
+        "contrastWithHud": "Ohio ORC 3781 off-frame Industrialized Units built to the Residential Code of Ohio on permanent foundations are generally eligible for standard real-property mortgages and refinancing—subject to lender underwriting, builder approval, and local comparable-sale appraisals."
+      }
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "wave1PriorityRank": 5,
+      "searchVolumeMonthly": 3600,
+      "gefeiKd": null,
+      "regulatoryAgency": {
+        "name": "North Carolina Department of Insurance — Office of State Fire Marshal (OSFM) Manufactured Building Division",
+        "shortName": "NCDOI OSFM",
+        "statuteRef": "N.C. Gen. Stat. § 143-139.1 (incl. single-family roof pitch >=5/12 & 10-in. eave minimums for on-frame modular)",
+        "adoptedResidentialCode": "North Carolina State Building Code — Residential Code (NCRC, IRC-based)",
+        "labelMechanism": "State of North Carolina Modular Construction Validating Stamp (third-party agency certified; non-licensed erectors require $5,000 surety bond)",
+        "officialProgramUrl": "https://www.ncosfm.gov/manufactured-bldg/modular-buildings",
+        "officialRegistryUrl": "https://www.ncosfm.gov/manufactured-bldg/modular-buildings",
+        "officialCodesUrl": "https://www.ncosfm.gov/codes"
+      },
+      "climateAndHazardProfile": {
+        "primaryHazardKey": "high_wind",
+        "primaryHazardLabel": "Coastal Wind Zone (Outer Banks/Eastern NC) & Appalachian Mountain Slopes (Western NC)",
+        "frostDepthInches": 12,
+        "recommendedFoundations": [
+          "crawlspace",
+          "slab",
+          "basement"
+        ],
+        "discouragedFoundations": [],
+        "foundationNote": "Masonry crawlspaces are the most common Piedmont/Mountain modular foundation; steep Western NC mountain lots add grading, retaining walls, and heavier crane reach costs."
+      },
+      "costBenchmarks": {
+        "factoryBoxPerSqFt": {
+          "low": 80,
+          "mid": 106,
+          "high": 148
+        },
+        "foundationPerFootprintSqFt": {
+          "slab": {
+            "low": 8.5,
+            "mid": 12,
+            "high": 17
+          },
+          "crawlspace": {
+            "low": 11.5,
+            "mid": 16,
+            "high": 23
+          },
+          "basement": {
+            "low": 26,
+            "mid": 36,
+            "high": 50
+          }
+        },
+        "craneAndSetBase": {
+          "low": 4300,
+          "mid": 6700,
+          "high": 11200
+        },
+        "cranePerAdditionalModule": {
+          "low": 950,
+          "mid": 1400,
+          "high": 2150
+        },
+        "sitePrepAndPermits": {
+          "low": 6800,
+          "mid": 11800,
+          "high": 20500
+        },
+        "utilitiesMunicipal": {
+          "low": 5000,
+          "mid": 8500,
+          "high": 14000
+        },
+        "utilitiesRuralWellSeptic": {
+          "low": 14500,
+          "mid": 23500,
+          "high": 36500
+        },
+        "hazardUpgradePerSqFt": {
+          "standard": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_wind": {
+            "low": 9,
+            "mid": 15,
+            "high": 23
+          },
+          "high_snow": {
+            "low": 4,
+            "mid": 7,
+            "high": 11
+          },
+          "high_seismic_wui": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          }
+        }
+      },
+      "loanEligibility": {
+        "ircModularEligible": true,
+        "eligibleLoanTypes": [
+          "Conventional 30-Year Construction-to-Permanent",
+          "FHA One-Time Close",
+          "VA Construction Loan",
+          "USDA Single-Close (eligible rural zones)"
+        ],
+        "contrastWithHud": "Off-frame modular homes bearing the NC OSFM Modular Construction Validating Stamp on permanent foundations are generally eligible for standard conventional mortgages—subject to lender underwriting, builder approval, and local appraisal comps; note on-frame modulars face Fannie Mae purchase exclusions and require Freddie Mac, FHA, or portfolio lenders."
+      }
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "wave1PriorityRank": 6,
+      "searchVolumeMonthly": 2900,
+      "gefeiKd": null,
+      "regulatoryAgency": {
+        "name": "California Department of Housing and Community Development (HCD) — Factory-Built Housing (FBH) Program",
+        "shortName": "CA HCD FBH",
+        "statuteRef": "California Health & Safety Code Division 13, Part 6 (§ 19960–19997); 25 CCR Chapter 3",
+        "adoptedResidentialCode": "California Building Standards Code (Title 24 — CRC, Mandatory Rooftop Solar PV, CALGreen, & WUI Chapter 7A)",
+        "labelMechanism": "California HCD Factory-Built Housing Insignia of Approval issued via HCD-certified DAA (Design Approval Agency) & QAA (Quality Assurance Agency)",
+        "officialProgramUrl": "https://www.hcd.ca.gov/building-standards/fbh",
+        "officialRegistryUrl": "https://www.hcd.ca.gov/building-standards/fbh",
+        "officialCodesUrl": "https://www.dgs.ca.gov/BSC/Codes"
+      },
+      "climateAndHazardProfile": {
+        "primaryHazardKey": "high_seismic_wui",
+        "primaryHazardLabel": "Seismic Design Category D/E, Title 24 Mandatory Rooftop Solar PV, & WUI Wildfire Chapter 7A",
+        "frostDepthInches": 12,
+        "recommendedFoundations": [
+          "slab",
+          "crawlspace"
+        ],
+        "discouragedFoundations": [
+          "basement"
+        ],
+        "foundationNote": "Seismic tie-downs, engineered shear footings, Title 24 mandatory rooftop solar PV and battery readiness, fire sprinklers, and high local impact/school fees drive California site and code costs far above US averages."
+      },
+      "costBenchmarks": {
+        "factoryBoxPerSqFt": {
+          "low": 125,
+          "mid": 168,
+          "high": 245
+        },
+        "foundationPerFootprintSqFt": {
+          "slab": {
+            "low": 16,
+            "mid": 23,
+            "high": 33
+          },
+          "crawlspace": {
+            "low": 20,
+            "mid": 28.5,
+            "high": 40
+          },
+          "basement": {
+            "low": 55,
+            "mid": 75,
+            "high": 105
+          }
+        },
+        "craneAndSetBase": {
+          "low": 7500,
+          "mid": 11500,
+          "high": 18500
+        },
+        "cranePerAdditionalModule": {
+          "low": 1600,
+          "mid": 2400,
+          "high": 3600
+        },
+        "sitePrepAndPermits": {
+          "low": 18000,
+          "mid": 32000,
+          "high": 55000
+        },
+        "utilitiesMunicipal": {
+          "low": 11000,
+          "mid": 18500,
+          "high": 30000
+        },
+        "utilitiesRuralWellSeptic": {
+          "low": 24000,
+          "mid": 39000,
+          "high": 60000
+        },
+        "hazardUpgradePerSqFt": {
+          "standard": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_wind": {
+            "low": 0,
+            "mid": 0,
+            "high": 0
+          },
+          "high_snow": {
+            "low": 12,
+            "mid": 19,
+            "high": 28
+          },
+          "high_seismic_wui": {
+            "low": 22,
+            "mid": 34,
+            "high": 52
+          }
+        }
+      },
+      "loanEligibility": {
+        "ircModularEligible": true,
+        "eligibleLoanTypes": [
+          "Conventional 30-Year Construction-to-Permanent",
+          "Jumbo Construction Loan",
+          "FHA One-Time Close",
+          "VA Construction Loan",
+          "USDA Single-Close (eligible rural zones)"
+        ],
+        "contrastWithHud": "California HCD FBH-insignia off-frame modular homes built to Title 24 permanent-foundation standards are generally eligible for conventional and jumbo real-estate financing—subject to lender underwriting, builder/plant approval, permanent foundation engineering sign-off, and local comparable-sale appraisals."
+      }
+    }
+  ],
+  "source": "https://modularhomedb.com/modular-home-cost-calculator/",
+  "license": "CC-BY-4.0",
+  "attributionRequired": "ModularHomeDB (https://modularhomedb.com)",
+  "verifiedTurnkeyRanges": {
+    "TX": {
+      "low": 115,
+      "high": 195,
+      "label": "$115–$195/sf"
+    },
+    "FL": {
+      "low": 155,
+      "high": 260,
+      "label": "$155–$260/sf"
+    },
+    "MI": {
+      "low": 135,
+      "high": 225,
+      "label": "$135–$225/sf"
+    },
+    "OH": {
+      "low": 125,
+      "high": 210,
+      "label": "$125–$210/sf"
+    },
+    "NC": {
+      "low": 125,
+      "high": 215,
+      "label": "$125–$215/sf"
+    },
+    "CA": {
+      "low": 220,
+      "high": 380,
+      "label": "$220–$380/sf"
+    }
+  }
+}
